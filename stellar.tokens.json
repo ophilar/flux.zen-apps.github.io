@@ -1,0 +1,25 @@
+{
+  "colors": {
+    "DeepSpaceBlack": "#000000",
+    "VoidDarkGray": "#121212",
+    "PanelGray": "#263238",
+    "SurfaceGray": "#1E1E1E",
+    "WarpCoreCyan": "#00E5FF",
+    "EngineeringOrange": "#FF9100",
+    "SensorPurple": "#651FFF",
+    "AlertRed": "#FF1744",
+    "BioGreen": "#00E676",
+    "DataYellow": "#FFEA00",
+    "ShieldBlue": "#2979FF",
+    "NebulaPink": "#FF4081",
+    "CosmicTeal": "#1DE9B6",
+    "StardustGold": "#FFD54F",
+    "TacticalMatteBlack": "#101010",
+    "QuantumWhite": "#FFFFFF",
+    "OffWhite": "#E0E0E0"
+  },
+  "metadata": {
+    "version": "1.1.0",
+    "lastUpdated": "2026-04-03"
+  }
+}

@@ -1,0 +1,136 @@
+:root {
+    --stellar-blue: #00E5FF;
+    --stellar-orange: #FF9900;
+    --stellar-green: #76FF03;
+    --stellar-red: #CC1919;
+    --stellar-bg: #050505;
+    --stellar-panel: rgba(18, 18, 18, 0.9);
+    --stellar-border: #00E5FF44;
+    --stellar-glow: 0 0 15px #00E5FF44;
+}
+
+body.theme-stellar {
+    background: var(--stellar-bg);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', 'Bahnschrift', sans-serif;
+}
+
+.theme-stellar .sidebar {
+    background: rgba(5, 5, 5, 0.95);
+    border-right: 1px solid var(--stellar-border);
+    box-shadow: 5px 0 20px rgba(0,0,0,0.5);
+}
+
+.theme-stellar .sidebar-item.active {
+    border-color: var(--stellar-blue);
+    background: rgba(0, 229, 255, 0.1);
+    box-shadow: inset 0 0 10px rgba(0, 229, 255, 0.2);
+}
+
+.theme-stellar .card, .theme-stellar .widget {
+    background: var(--stellar-panel);
+    border: 1px solid var(--stellar-border);
+    border-radius: 4px; /* SUI uses sharper rounded rects */
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-stellar .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 4px; height: 100%;
+    background: var(--stellar-blue);
+    opacity: 0.5;
+}
+
+.theme-stellar .app-title {
+    color: var(--stellar-blue);
+    text-shadow: 0 0 10px var(--stellar-blue);
+    font-weight: 800;
+}
+
+/* --- 3D Carousel Simulation --- */
+.carousel-container {
+    perspective: 1000px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-track {
+    position: relative;
+    width: 200px;
+    height: 250px;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.carousel-item {
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    background: var(--stellar-panel);
+    border: 1px solid var(--stellar-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+    cursor: pointer;
+    transition: transform 0.5s, opacity 0.5s;
+}
+
+.carousel-item:hover {
+    border-color: var(--stellar-blue);
+    box-shadow: var(--stellar-glow);
+}
+
+/* --- Glass & Panel Patterns --- */
+.sui-glass {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: var(--stellar-panel);
+    border: 1px solid var(--stellar-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.sui-card {
+    background: var(--stellar-panel);
+    border: 1px solid var(--stellar-border);
+    border-radius: 4px;
+    padding: 20px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sui-card:hover {
+    border-color: var(--stellar-blue);
+    box-shadow: var(--stellar-glow);
+}
+
+/* Status Indicators */
+.sui-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.sui-status-online {
+    background: var(--stellar-green);
+    box-shadow: 0 0 8px var(--stellar-green);
+}
+
+.sui-status-offline {
+    background: var(--stellar-red);
+}
+
+/* Typography Extensions */
+.sui-label {
+    font-size: 0.7rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--stellar-blue);
+    opacity: 0.8;
+}
